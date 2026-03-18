@@ -1,0 +1,135 @@
+.nav1 {
+    background: var(--navy);
+    border-bottom: 3px solid var(--grana);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-top {
+    display: flex;
+    align-items: center;
+    gap: var(--gap-md);
+    padding: 10px 32px;
+    border-bottom: 1px solid var(--navy-ll);
+    max-width: var(--max-w);
+    margin: 0 auto;
+    
+}
+
+.logo {
+    height: 50px;
+    width: auto;
+}
+
+.title {
+    color: var(--white);
+    font-weight: 900;
+    font-size: 22px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.sub-title {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.btn {
+    margin-left: auto;
+}
+
+.live {
+    background: var(--grana);
+    color: var(--white);
+    padding: 6px 16px;
+    border-radius: var(--radius-sm);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+}
+
+.nav2 {
+    display: flex;
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 32px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.nav2::-webkit-scrollbar { display: none; }
+
+.list-cnt {
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    color: var(--muted);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 2px;
+    padding: 14px 18px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+    font-family: inherit;
+    text-decoration: none;
+}
+
+.list-cnt:hover {
+    color: var(--white);
+    border-bottom-color: var(--grana);
+}
+
+.list-cnt--active {
+    color: var(--white);
+    border-bottom-color: var(--grana);
+}
+
+@media (max-width: 768px) {
+    .nav-top {
+        padding: 10px 16px;
+    }
+
+    .title {
+        font-size: 16px;
+    }
+
+    .sub-title {
+        display: none;
+    }
+
+    .live {
+        font-size: 10px;
+        padding: 5px 10px;
+    }
+
+    .nav2 {
+        padding: 0 12px;
+    }
+
+    .list-cnt {
+        font-size: 10px;
+        padding: 12px 10px;
+        letter-spacing: 1px;
+    }
+}
+
+@media (max-width: 480px) {
+    .title {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .logo {
+        height: 36px;
+    }
+
+    .list-cnt {
+        font-size: 9px;
+        padding: 10px 8px;
+    }
+}

@@ -1,0 +1,471 @@
+.messi-page {
+    min-height: 100vh;
+    background: var(--navy);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+}
+
+
+.messi-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(10, 17, 40, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 2px solid var(--navy-ll);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 32px;
+}
+
+.messi-navbar-title {
+    color: var(--white);
+    font-weight: 900;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.messi-navbar-back {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 7px 14px;
+    border: 1px solid var(--navy-ll);
+    border-radius: 6px;
+    transition: all 0.15s;
+}
+
+.messi-navbar-back:hover {
+    color: var(--white);
+    border-color: var(--gold);
+}
+
+
+.messi-hero {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-ll) 50%, rgba(0,77,159,0.3) 100%);
+    padding: 80px 32px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid var(--navy-ll);
+}
+
+.messi-hero-stripes {
+    position: absolute;
+    inset: 0;
+    opacity: 0.04;
+    background: repeating-linear-gradient(
+        -55deg,
+        var(--blau), var(--blau) 10px,
+        var(--grana) 10px, var(--grana) 20px
+    );
+    pointer-events: none;
+}
+
+.messi-hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.messi-hero-label {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin: 0 0 12px;
+}
+
+.messi-hero-title {
+    color: var(--white);
+    font-size: 56px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin: 0 0 12px;
+}
+
+.messi-hero-sub {
+    color: var(--off-white);
+    opacity: 0.7;
+    font-size: 15px;
+    margin: 0;
+}
+
+
+.messi-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 48px 24px;
+}
+
+
+.messi-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 48px;
+}
+
+.messi-stat-card {
+    background: var(--navy-l);
+    border: 1px solid var(--navy-ll);
+    border-radius: 12px;
+    padding: 24px 16px;
+    text-align: center;
+    transition: transform 0.15s;
+}
+
+.messi-stat-card:hover { transform: translateY(-3px); }
+
+.messi-stat-val {
+    color: var(--gold);
+    font-size: 34px;
+    font-weight: 900;
+    margin: 0 0 6px;
+}
+
+.messi-stat-label {
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+
+.messi-section-title {
+    color: var(--white);
+    font-size: 20px;
+    font-weight: 900;
+    margin: 0 0 24px;
+    padding-left: 14px;
+    border-left: 4px solid var(--grana);
+}
+
+
+.messi-ballons-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 48px;
+}
+
+.messi-ballon-card {
+    background: var(--navy-l);
+    border: 1px solid var(--navy-ll);
+    border-radius: 10px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    transition: transform 0.15s, border-color 0.15s;
+}
+
+.messi-ballon-card:hover {
+    transform: translateX(4px);
+    border-color: var(--gold);
+}
+
+.messi-ballon-icon { font-size: 28px; flex-shrink: 0; }
+
+.messi-ballon-award {
+    color: var(--gold);
+    font-weight: 900;
+    font-size: 14px;
+    margin: 0 0 4px;
+}
+
+.messi-ballon-detail {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 0;
+}
+
+
+.messi-records-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.messi-record-card {
+    background: var(--navy-l);
+    border: 1px solid var(--navy-ll);
+    border-radius: 10px;
+    padding: 18px 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    transition: transform 0.15s, border-color 0.15s;
+}
+
+.messi-record-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--grana);
+}
+
+.messi-record-icon { font-size: 26px; flex-shrink: 0; margin-top: 2px; }
+
+.messi-record-titre {
+    color: var(--white);
+    font-weight: 800;
+    font-size: 14px;
+    margin: 0 0 4px;
+}
+
+.messi-record-desc {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+
+@media (max-width: 768px) {
+    .messi-navbar {
+        padding: 12px 20px;
+    }
+
+    .messi-navbar-title {
+        font-size: 14px;
+    }
+
+    .messi-navbar-back {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+
+    .messi-hero {
+        padding: 60px 20px;
+    }
+
+    .messi-hero-title {
+        font-size: 42px;
+        letter-spacing: 2px;
+    }
+
+    .messi-hero-sub {
+        font-size: 14px;
+    }
+
+    .messi-content {
+        padding: 32px 16px;
+    }
+
+    .messi-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .messi-stat-card {
+        padding: 20px 12px;
+    }
+
+    .messi-stat-val {
+        font-size: 28px;
+    }
+
+    .messi-section-title {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    .messi-ballons-grid,
+    .messi-records-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .messi-ballon-card,
+    .messi-record-card {
+        padding: 14px 16px;
+    }
+
+    .messi-ballon-icon,
+    .messi-record-icon {
+        font-size: 24px;
+    }
+
+    .messi-ballon-award,
+    .messi-record-titre {
+        font-size: 13px;
+    }
+
+    .messi-ballon-detail,
+    .messi-record-desc {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 480px) {
+    .messi-navbar {
+        padding: 10px 16px;
+    }
+
+    .messi-navbar-title {
+        font-size: 13px;
+    }
+
+    .messi-navbar-back {
+        font-size: 11px;
+        padding: 5px 10px;
+    }
+
+    .messi-hero {
+        padding: 40px 16px;
+    }
+
+    .messi-hero-label {
+        font-size: 10px;
+        letter-spacing: 2px;
+        margin-bottom: 8px;
+    }
+
+    .messi-hero-title {
+        font-size: 32px;
+        letter-spacing: 1px;
+    }
+
+    .messi-hero-sub {
+        font-size: 13px;
+    }
+
+    .messi-content {
+        padding: 24px 12px;
+    }
+
+    .messi-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .messi-stat-card {
+        padding: 16px 10px;
+    }
+
+    .messi-stat-val {
+        font-size: 24px;
+    }
+
+    .messi-stat-label {
+        font-size: 11px;
+    }
+
+    .messi-section-title {
+        font-size: 16px;
+        margin-bottom: 16px;
+    }
+
+    .messi-ballons-grid,
+    .messi-records-grid {
+        gap: 8px;
+    }
+
+    .messi-ballon-card,
+    .messi-record-card {
+        padding: 12px 14px;
+        gap: 12px;
+    }
+
+    .messi-ballon-icon,
+    .messi-record-icon {
+        font-size: 20px;
+    }
+
+    .messi-ballon-award,
+    .messi-record-titre {
+        font-size: 12px;
+    }
+
+    .messi-ballon-detail,
+    .messi-record-desc {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 450px) {
+    .messi-navbar {
+        padding: 8px 12px;
+    }
+
+    .messi-navbar-title {
+        font-size: 12px;
+    }
+
+    .messi-navbar-back {
+        font-size: 10px;
+        padding: 4px 8px;
+    }
+
+    .messi-hero {
+        padding: 30px 12px;
+    }
+
+    .messi-hero-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+        margin-bottom: 6px;
+    }
+
+    .messi-hero-title {
+        font-size: 28px;
+        letter-spacing: 0.5px;
+    }
+
+    .messi-hero-sub {
+        font-size: 12px;
+    }
+
+    .messi-content {
+        padding: 20px 10px;
+    }
+
+    .messi-stats-grid {
+        gap: 8px;
+    }
+
+    .messi-stat-card {
+        padding: 14px 8px;
+    }
+
+    .messi-stat-val {
+        font-size: 20px;
+    }
+
+    .messi-stat-label {
+        font-size: 10px;
+    }
+
+    .messi-section-title {
+        font-size: 15px;
+        margin-bottom: 14px;
+        padding-left: 10px;
+        border-left-width: 3px;
+    }
+
+    .messi-ballons-grid,
+    .messi-records-grid {
+        gap: 6px;
+    }
+
+    .messi-ballon-card,
+    .messi-record-card {
+        padding: 10px 12px;
+        gap: 10px;
+    }
+
+    .messi-ballon-icon,
+    .messi-record-icon {
+        font-size: 18px;
+    }
+
+    .messi-ballon-award,
+    .messi-record-titre {
+        font-size: 11px;
+    }
+
+    .messi-ballon-detail,
+    .messi-record-desc {
+        font-size: 9px;
+    }
+}

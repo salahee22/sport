@@ -1,0 +1,652 @@
+.accueil-page {
+    background: var(--navy);
+    min-height: 100vh;
+}
+
+
+.accueil-content {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-ll) 60%, rgba(0,77,159,0.27) 100%);
+    padding: 60px 32px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid var(--navy-ll);
+}
+
+.accueil-content::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    opacity: 0.04;
+    background: repeating-linear-gradient(
+        -55deg,
+        var(--blau), var(--blau) 10px,
+        var(--grana) 10px, var(--grana) 20px
+    );
+    pointer-events: none;
+}
+
+.logo-FCB {
+    height: 90px;
+    width: auto;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+.hero-title {
+    color: var(--white);
+    font-size: 42px;
+    font-weight: 900;
+    margin: 0 0 8px;
+    letter-spacing: 4px;
+}
+
+.hero-sub {
+    color: var(--grana);
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 5px;
+    margin: 0 0 12px;
+    text-transform: uppercase;
+}
+
+.hero-descrip {
+    color: var(--off-white);
+    opacity: 0.6;
+    font-size: 14px;
+    max-width: 500px;
+    margin: 0 auto 36px;
+}
+
+.titre {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.titre-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 80px;
+}
+
+.nmb-titre {
+    color: var(--gold);
+    font-size: 28px;
+    font-weight: 900;
+    margin: 0;
+    line-height: 1;
+}
+
+.name-titre {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin: 4px 0 0;
+    text-align: center;
+}
+
+
+.actu {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 20px;
+    border-bottom: 1px solid var(--navy-ll);
+}
+
+.actu-title {
+    color: var(--white);
+    font-weight: 900;
+    font-size: 26px;
+    text-align: center;
+    margin: 0 0 32px;
+    letter-spacing: 2px;
+}
+
+.box-actu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.actu-card {
+    background: var(--navy-l);
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.actu-card:hover {
+    transform: translateY(-5px);
+}
+
+.actu-img-wrap {
+    overflow: hidden;
+}
+
+.actu-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s;
+}
+
+.actu-card:hover .actu-img {
+    transform: scale(1.06);
+}
+
+.actu-body {
+    padding: 14px;
+}
+
+.actu-card-titre {
+    color: var(--white);
+    font-weight: 800;
+    font-size: 15px;
+    margin: 0 0 14px;
+    line-height: 1.4;
+}
+
+.actu-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--navy-ll);
+    padding-top: 10px;
+}
+
+.actu-tag {
+    color: var(--grana);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.actu-time {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+
+.le-stade {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 20px;
+    border-bottom: 1px solid var(--navy-ll);
+}
+
+.camp-nou {
+    color: var(--white);
+    font-weight: 900;
+    font-size: 16px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0 0 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.camp-nou::before {
+    content: '';
+    display: block;
+    width: 4px;
+    height: 22px;
+    background: var(--grana);
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+.descrip-camp {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0 0 24px;
+}
+
+.box-camp {
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card-camp1 {
+    position: relative;
+}
+
+.actu-img1 {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    filter: brightness(0.45);
+    display: block;
+}
+
+.card-camp1 .title-card {
+    position: absolute;
+    top: 20px;
+    left: 24px;
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin: 0;
+    font-weight: 800;
+}
+
+.card-camp1 .descrip-card {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    right: 24px;
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 700;
+    max-width: 560px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+.legendes {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 20px;
+    border-bottom: 1px solid var(--navy-ll);
+}
+
+.legendes-title {
+    color: var(--white);
+    font-weight: 900;
+    font-size: 16px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0 0 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.legendes-title::before {
+    content: '';
+    display: block;
+    width: 4px;
+    height: 22px;
+    background: var(--grana);
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+.legendes-descrip {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0 0 28px;
+}
+
+
+.legende-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border: 1px solid var(--navy-ll);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.legende-card {
+    background: linear-gradient(160deg, #0d1835 0%, #0a1628 100%);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    border-right: 1px solid var(--navy-ll);
+    border-bottom: 1px solid var(--navy-ll);
+}
+
+.legende-card:nth-child(3n) { border-right: none; }
+.legende-card:nth-last-child(-n+3) { border-bottom: none; }
+
+
+.legende-img-wrap {
+    position: relative;
+    overflow: hidden;
+}
+
+.legende-photo {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    transition: transform 0.4s;
+    filter: brightness(0.85);
+}
+
+.legende-card:hover .legende-photo {
+    transform: scale(1.06);
+    filter: brightness(0.6);
+}
+
+.legende-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.legende-card:hover .legende-overlay {
+    opacity: 1;
+}
+
+.legende-overlay-stats {
+    display: flex;
+    gap: 32px;
+    text-align: center;
+}
+
+.overlay-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.overlay-val {
+    color: var(--white);
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.overlay-label {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+
+.legende-info {
+    padding: 18px 16px;
+    background: linear-gradient(160deg, #0e1d3a 0%, #0a1628 100%);
+    border-top: 2px solid var(--blau);
+}
+
+.legende-name {
+    color: var(--white);
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin: 0 0 4px;
+    text-transform: uppercase;
+}
+
+.legende-poste {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    margin: 0 0 16px;
+}
+
+.legende-stats-row {
+    display: flex;
+    gap: 8px;
+}
+
+.legende-stat {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    background: rgba(255,255,255,0.04);
+    border-radius: 6px;
+    padding: 8px;
+}
+
+.stat-label {
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+}
+
+.stat-val {
+    color: var(--white);
+    font-size: 22px;
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+.stat-saison {
+    color: var(--muted);
+    font-size: 9px;
+    margin-top: 6px;
+}
+
+.stat-saison-val {
+    color: var(--gold);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+
+.fin-hero {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 20px 64px;
+}
+
+.le-reste {
+    color: var(--white);
+    font-weight: 900;
+    font-size: 16px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0 0 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.le-reste::before {
+    content: '';
+    display: block;
+    width: 4px;
+    height: 22px;
+    background: var(--grana);
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+.explore-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.exp-card {
+    background: var(--navy-l);
+    border: 1px solid var(--navy-ll);
+    border-radius: var(--radius-md);
+    padding: 22px 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    transition: border-color 0.15s, transform 0.15s;
+}
+
+.exp-card:hover {
+    border-color: var(--grana);
+    transform: translateY(-2px);
+}
+
+.exp-icon {
+    font-size: 26px;
+    flex-shrink: 0;
+}
+
+.exp-titre {
+    color: var(--white);
+    font-weight: 700;
+    font-size: 14px;
+    flex: 1;
+}
+
+.exp-arrow {
+    color: var(--muted);
+    font-size: 22px;
+}
+
+@media (max-width: 1024px) {
+    .box-actu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .legende-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .explore-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .accueil-content {
+        padding: 40px 20px;
+    }
+
+    .hero-title {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    .hero-sub {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .logo-FCB {
+        height: 70px;
+    }
+
+    .titre {
+        gap: 16px;
+    }
+
+    .nmb-titre {
+        font-size: 22px;
+    }
+
+    .name-titre {
+        font-size: 10px;
+    }
+
+    /* Actualités */
+    .actu {
+        padding: 28px 16px;
+    }
+
+    .actu-title {
+        font-size: 18px;
+    }
+
+    .box-actu {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .actu-img {
+        height: 160px;
+    }
+
+    .actu-card-titre {
+        font-size: 13px;
+    }
+
+    /* Stade */
+    .le-stade {
+        padding: 28px 16px;
+    }
+
+    .actu-img1 {
+        height: 200px;
+    }
+
+    /* Joueurs */
+    .legendes {
+        padding: 28px 16px;
+    }
+
+    .legende-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2px;
+    }
+
+    .legende-photo,
+    .legende-photo-placeholder {
+        height: 280px;
+    }
+
+    .legende-nom {
+        font-size: 16px;
+    }
+
+    .ls-val {
+        font-size: 18px;
+    }
+
+    /* Explorer */
+    .fin-hero {
+        padding: 28px 16px 40px;
+    }
+
+    .explore-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 22px;
+    }
+
+    .box-actu {
+        grid-template-columns: 1fr;
+    }
+
+    .actu-img {
+        height: 200px;
+    }
+
+    .legende-list {
+        grid-template-columns: 1fr;
+    }
+
+    .legende-photo,
+    .legende-photo-placeholder {
+        height: 320px;
+    }
+
+    .explore-box {
+        grid-template-columns: 1fr;
+    }
+
+    .titre {
+        gap: 12px;
+    }
+
+    .titre-item {
+        min-width: 60px;
+    }
+}
